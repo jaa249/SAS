@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw5_gtsg_phreg",
+  "source_file": "HW5.sas",
+  "source_blob_sha": "09299697ec668c3e6a6b12a44b24be2f5566dcd4",
+  "source_commit": "8ecfe5583712b97e206fce23734af22403d0bedc",
+  "notes": "PROC PHREG with Efron ties, a time-dependent trt*log(t) proportionality test and a piecewise Z1/Z2 treatment split; GTSG_LONG.txt replaced by 90 inline mock rows (INFILE datalines), libname removed; first part of HW5.sas only"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hw4_actg320_phreg",
+  "source_file": "HW4.sas",
+  "source_blob_sha": "d7bec4f2c04aacd1c3ae1e6a47f0d48a6050c34e",
+  "source_commit": "8ecfe5583712b97e206fce23734af22403d0bedc",
+  "notes": "ACTG320 Cox models with treatment interactions and transformed covariates; actg320.csv import replaced by 90 inline mock rows; libname removed; leading PROC UNIVARIATE and trailing macro omitted"
+}

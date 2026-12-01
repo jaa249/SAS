@@ -1,0 +1,62 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+5          DATA  gtsg;
+6          INFILE  datalines firstobs=2;
+7          INPUT obs t trt c;
+8          drop obs;
+9          datalines;
+101        ;
+102        run;
+NOTE: DATA WORK.GTSG
+
+NOTE: Processing inline DATALINES (91 lines)
+
+NOTE: The data set WORK.GTSG has 90 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+103
+104        proc phreg data=gtsg;
+105        class trt / ref=first;
+106        model t*c(0) = trt/ ties=efron;
+107        hazardratio trt / diff=ref;
+108        run;
+NOTE: PROC PHREG data=WORK.GTSG
+
+109
+110        proc phreg data=gtsg;
+111        model t*c(0) = trt t_trt / risklimits ties=efron;
+112        t_trt = trt*log(t);
+113        proportionality_test: test t_trt;
+114        run;
+NOTE: PROC PHREG data=WORK.GTSG
+
+115
+116
+117        data gtsgfix;
+118        set gtsg;
+119        if trt = 1 AND t le 254 then Z1 = 1;
+120        	else Z1 = 0;
+121        if trt = 1 AND t > 254 then Z2 = 1;
+122        	else Z2 = 0;
+123
+124        run;
+NOTE: DATA WORK.GTSGFIX
+
+
+NOTE: There were 90 observations read from the data set WORK.GTSG.
+NOTE: The data set WORK.GTSGFIX has 90 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+125
+126        proc phreg data=gtsgfix;
+127        class Z1 Z2 / ref=first;
+128        model t*c(0) = Z1 Z2 / risklimits ties=efron;
+129        run;
+NOTE: PROC PHREG data=WORK.GTSGFIX
+
