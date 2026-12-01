@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_finalexam_recid_phreg",
+  "source_file": "FinalExam.sas",
+  "source_blob_sha": "b44d23740fe4170b1fc0f7a35b83ff9b812932ce",
+  "source_commit": "8ecfe5583712b97e206fce23734af22403d0bedc",
+  "notes": "Recidivism Cox models (PROC PHREG, type3, hazardratio, time-dependent age*log(week)); Recid.csv import replaced by 90 inline mock rows; libname removed"
+}

@@ -1,0 +1,183 @@
+                                                   The Jenner System               04:53 Tuesday, December 1, 2026     1
+
+                                                  The PHREG Procedure
+                                                   Model Information      
+
+                                             Data Set            WORK.GTSG
+                                             Dependent Variable  t        
+                                             Censoring Variable  c        
+                                             Censoring Value(s)  0        
+                                             Ties Handling       EFRON    
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          trt       0                        0
+                                                    1                        1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         90        74        16             17.78
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              527.922          527.835
+                                     AIC                   527.922          529.835
+                                     SBC                   527.922          532.139
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.0871         1      0.7678
+                                   Score                 0.0872         1      0.7678
+                                   Wald                  0.0872         1      0.7678
+
+                                                     Type 3 Tests                  
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    trt              1           0.0872      0.7678
+
+                                       Analysis of Maximum Likelihood Estimates                           
+
+             Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+             ---------  --------  --------  --------  --------------  ----------  ----------  ------------
+             trt        1                1   0.06971         0.23611      0.0872      0.7678         1.072
+
+                                                     Hazard Ratios                    
+
+                                 Description  Hazard Ratio  95% Lower CL  95% Upper CL
+                                 -----------  ------------  ------------  ------------
+                                 trt 1 vs 0          1.072         0.675         1.703
+
+                                                   The Jenner System               04:53 Tuesday, December 1, 2026     2
+
+                                                  The PHREG Procedure
+                                                   Model Information      
+
+                                             Data Set            WORK.GTSG
+                                             Dependent Variable  t        
+                                             Censoring Variable  c        
+                                             Censoring Value(s)  0        
+                                             Ties Handling       EFRON    
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         90        74        16             17.78
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              527.922          526.154
+                                     AIC                   527.922          530.154
+                                     SBC                   527.922          534.762
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      1.7682         2      0.4131
+                                   Score                 1.7752         2      0.4116
+                                   Wald                  1.7461         2      0.4177
+
+                                       Analysis of Maximum Likelihood Estimates                                    
+
+    Parameter        DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+    ---------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+    trt               1  -1.12349         0.95963      1.3707      0.2417         0.325         0.050         2.133
+    T_TRT             1   0.25213         0.19612      1.6527      0.1986         1.287         0.876         1.890
+
+                                           Linear Hypothesis Testing Results     
+
+                                       Label           DF  Chi-Square  Pr > ChiSq
+                                       --------  --------  ----------  ----------
+                                       Test 1           1      1.6527      0.1986
+
+                                                   The Jenner System               04:53 Tuesday, December 1, 2026     3
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                            Data Set            WORK.GTSGFIX
+                                            Dependent Variable  t           
+                                            Censoring Variable  c           
+                                            Censoring Value(s)  0           
+                                            Ties Handling       EFRON       
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          Z1        0                        0
+                                                    1                        1
+                                          Z2        0                        0
+                                                    1                        1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         90        74        16             17.78
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              527.922          501.014
+                                     AIC                   527.922          505.014
+                                     SBC                   527.922          509.622
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     26.9081         2      <.0001
+                                   Score                26.5340         2      <.0001
+                                   Wald                 23.1687         2      <.0001
+
+                                                     Type 3 Tests                  
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    Z1               1          12.0580      0.0005
+                                    Z2               1           6.8534      0.0088
+
+                                        Analysis of Maximum Likelihood Estimates                                         
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+Z1         1                1   1.03808         0.29895     12.0580      0.0005         2.824         1.572         5.073
+Z2         1                1  -1.03231         0.39433      6.8534      0.0088         0.356         0.164         0.771
+

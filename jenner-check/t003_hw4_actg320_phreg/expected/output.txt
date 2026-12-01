@@ -1,0 +1,289 @@
+                                                   The Jenner System               04:53 Tuesday, December 1, 2026     1
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                            Data Set            WORK.ACTG320
+                                            Dependent Variable  time        
+                                            Censoring Variable  censor      
+                                            Censoring Value(s)  0           
+                                            Ties Handling       EFRON       
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                Class Level Information             
+
+                                                              Design Variables
+                                    Class     Value                                 
+                                    --------  --------  --------  --------  --------
+                                    tx        0                0                    
+                                              1                1                    
+                                    sex       0                0                    
+                                              1                1                    
+                                    ivdrug    0                0                    
+                                              1                1                    
+                                    karnof    70               0         0         0
+                                              80               1         0         0
+                                              90               0         1         0
+                                              100              0         0         1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         90        27        63             70.00
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              186.787          175.254
+                                     AIC                   186.787          209.254
+                                     SBC                   186.787          231.283
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     11.5335        17      0.8275
+                                   Score                 9.9790        17      0.9045
+                                   Wald                  8.5720        17      0.9527
+
+                                                      Type 3 Tests                     
+
+                                 Effect                 DF  Wald Chi-Square  Pr > ChiSq
+                                 ---------------  --------  ---------------  ----------
+                                 tx                      1           0.9672      0.3254
+                                 age                     1           0.2528      0.6151
+                                 sex                     1           0.8717      0.3505
+                                 ivdrug                  1           0.0115      0.9147
+                                 karnof                  3           1.8862      0.5964
+                                 cd4_sqrt                1           0.0127      0.9102
+                                 priorzdv_log            1           0.0002      0.9899
+                                 priorzdv_log*tx         1           0.4930      0.4826
+                                 age*tx                  1           1.2761      0.2586
+                                 tx*karnof               3           0.0610      0.9961
+                                 cd4_sqrt*tx             1           0.3830      0.5360
+                                 tx*sex                  1           0.7348      0.3913
+                                 tx*ivdrug               1           0.3190      0.5722
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+         Parameter                          DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+         -----------------  --------  --------  --------  --------------  ----------  ----------  ------------
+         tx                 1                1  -3.39723         3.45431      0.9672      0.3254         0.033
+         age                                 1  -0.01898         0.03775      0.2528      0.6151         0.981
+         sex                1                1  -0.64294         0.68864      0.8717      0.3505         0.526
+         ivdrug             1                1  -0.07436         0.69415      0.0115      0.9147         0.928
+         karnof             80               1   0.07177         1.06718      0.0045      0.9464         1.074
+         karnof             90               1   0.06164         0.92377      0.0045      0.9468         1.064
+         karnof             100              1  -1.54850         1.44133      1.1542      0.2827         0.213
+         cd4_sqrt                            1   0.01120         0.09929      0.0127      0.9102         1.011
+         priorzdv_log                        1   0.00502         0.39744      0.0002      0.9899         1.005
+         priorzdv_log*TX_1                   1   0.48613         0.69238      0.4930      0.4826         1.626
+         age*TX_1                            1   0.06708         0.05938      1.2761      0.2586         1.069
+         TX_1*KARNOF_80                      1   0.03300         1.41585      0.0005      0.9814         1.034
+         TX_1*KARNOF_90                      1   0.14593         1.47322      0.0098      0.9211         1.157
+         TX_1*KARNOF_100                     1   0.43553         2.03392      0.0459      0.8304         1.546
+         cd4_sqrt*TX_1                       1  -0.07524         0.12157      0.3830      0.5360         0.928
+         TX_1*SEX_1                          1   0.87120         1.01633      0.7348      0.3913         2.390
+         TX_1*IVDRUG_1                       1   0.72933         1.29123      0.3190      0.5722         2.074
+
+                                                               Hazard Ratios                                                               
+
+Description                                                                                        Hazard Ratio  95% Lower CL  95% Upper CL
+-------------------------------------------------------------------------------------------------  ------------  ------------  ------------
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=70 cd4_sqrt=11.5970613 sex=0 ivdrug=0          0.376         0.016         8.941
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=70 cd4_sqrt=11.5970613 sex=0 ivdrug=1          0.781         0.069         8.778
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=70 cd4_sqrt=11.5970613 sex=1 ivdrug=0          0.900         0.042        19.380
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=70 cd4_sqrt=11.5970613 sex=1 ivdrug=1          1.866         0.176        19.786
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=80 cd4_sqrt=11.5970613 sex=0 ivdrug=0          0.389         0.021         7.188
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=80 cd4_sqrt=11.5970613 sex=0 ivdrug=1          0.807         0.081         7.999
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=80 cd4_sqrt=11.5970613 sex=1 ivdrug=0          0.930         0.059        14.672
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=80 cd4_sqrt=11.5970613 sex=1 ivdrug=1          1.928         0.221        16.839
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=90 cd4_sqrt=11.5970613 sex=0 ivdrug=0          0.436         0.045         4.231
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=90 cd4_sqrt=11.5970613 sex=0 ivdrug=1          0.903         0.073        11.182
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=90 cd4_sqrt=11.5970613 sex=1 ivdrug=0          1.041         0.109         9.935
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=90 cd4_sqrt=11.5970613 sex=1 ivdrug=1          2.159         0.166        28.070
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=100 cd4_sqrt=11.5970613 sex=0 ivdrug=0         0.582         0.012        28.840
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=100 cd4_sqrt=11.5970613 sex=0 ivdrug=1         1.207         0.045        32.514
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=100 cd4_sqrt=11.5970613 sex=1 ivdrug=0         1.391         0.031        63.304
+tx 1 vs 0 At priorzdv_log=1.88689909 age=35.4111111 karnof=100 cd4_sqrt=11.5970613 sex=1 ivdrug=1         2.884         0.113        73.908
+
+                                                   The Jenner System               04:53 Tuesday, December 1, 2026     2
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                            Data Set            WORK.ACTG320
+                                            Dependent Variable  time        
+                                            Censoring Variable  censor      
+                                            Censoring Value(s)  0           
+                                            Ties Handling       EFRON       
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                Class Level Information             
+
+                                                              Design Variables
+                                    Class     Value                                 
+                                    --------  --------  --------  --------  --------
+                                    tx        0                0                    
+                                              1                1                    
+                                    sex       0                0                    
+                                              1                1                    
+                                    ivdrug    0                0                    
+                                              1                1                    
+                                    karnof    70               0         0         0
+                                              80               1         0         0
+                                              90               0         1         0
+                                              100              0         0         1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         90        27        63             70.00
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              186.787          177.643
+                                     AIC                   186.787          197.643
+                                     SBC                   186.787          210.601
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      9.1440        10      0.5185
+                                   Score                 7.5493        10      0.6728
+                                   Wald                  6.6013        10      0.7625
+
+                                                      Type 3 Tests                     
+
+                                 Effect                 DF  Wald Chi-Square  Pr > ChiSq
+                                 ---------------  --------  ---------------  ----------
+                                 tx                      1           0.2300      0.6315
+                                 age                     1           0.0048      0.9450
+                                 sex                     1           0.7283      0.3934
+                                 ivdrug                  1           0.1266      0.7220
+                                 karnof                  3           3.6940      0.2965
+                                 cd4_sqrt                1           0.1927      0.6607
+                                 priorzdv_log            1           0.0181      0.8930
+                                 priorzdv_log*tx         1           0.5564      0.4557
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+         Parameter                          DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+         -----------------  --------  --------  --------  --------------  ----------  ----------  ------------
+         tx                 1                1  -0.64407         1.34288      0.2300      0.6315         0.525
+         age                                 1   0.00186         0.02701      0.0048      0.9450         1.002
+         sex                1                1  -0.37723         0.44202      0.7283      0.3934         0.686
+         ivdrug             1                1   0.15545         0.43696      0.1266      0.7220         1.168
+         karnof             80               1   0.10104         0.60825      0.0276      0.8681         1.106
+         karnof             90               1   0.02278         0.65957      0.0012      0.9725         1.023
+         karnof             100              1  -1.42910         0.92133      2.4060      0.1209         0.240
+         cd4_sqrt                            1  -0.02301         0.05242      0.1927      0.6607         0.977
+         priorzdv_log                        1   0.04773         0.35475      0.0181      0.8930         1.049
+         priorzdv_log*TX_1                   1   0.44365         0.59478      0.5564      0.4557         1.558
+
+                                                     Hazard Ratios                                 
+
+                     Description                           Hazard Ratio  95% Lower CL  95% Upper CL
+                     ------------------------------------  ------------  ------------  ------------
+                     tx 1 vs 0 At priorzdv_log=1.88689909         1.213         0.484         3.038
+
+                                                   The Jenner System               04:53 Tuesday, December 1, 2026     3
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                            Data Set            WORK.ACTG320
+                                            Dependent Variable  time        
+                                            Censoring Variable  censor      
+                                            Censoring Value(s)  0           
+                                            Ties Handling       EFRON       
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                Class Level Information             
+
+                                                              Design Variables
+                                    Class     Value                                 
+                                    --------  --------  --------  --------  --------
+                                    tx        0                0                    
+                                              1                1                    
+                                    karnof    70               0         0         0
+                                              80               1         0         0
+                                              90               0         1         0
+                                              100              0         0         1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         90        27        63             70.00
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              186.787          178.471
+                                     AIC                   186.787          194.471
+                                     SBC                   186.787          204.838
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.3156         8      0.4033
+                                   Score                 6.9714         8      0.5397
+                                   Wald                  6.0456         8      0.6421
+
+                                                      Type 3 Tests                     
+
+                                 Effect                 DF  Wald Chi-Square  Pr > ChiSq
+                                 ---------------  --------  ---------------  ----------
+                                 tx                      1           0.2139      0.6437
+                                 age                     1           0.1502      0.6984
+                                 karnof                  3           3.8211      0.2814
+                                 cd4_sqrt                1           0.1182      0.7310
+                                 priorzdv_log            1           0.0029      0.9572
+                                 priorzdv_log*tx         1           0.4518      0.5015
+
+                                       Analysis of Maximum Likelihood Estimates                               
+
+         Parameter                          DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+         -----------------  --------  --------  --------  --------------  ----------  ----------  ------------
+         tx                 1                1  -0.60475         1.30761      0.2139      0.6437         0.546
+         age                                 1   0.00969         0.02501      0.1502      0.6984         1.010
+         karnof             80               1   0.10048         0.59130      0.0289      0.8651         1.106
+         karnof             90               1  -0.02756         0.64274      0.0018      0.9658         0.973
+         karnof             100              1  -1.47275         0.91868      2.5700      0.1089         0.229
+         cd4_sqrt                            1  -0.01765         0.05133      0.1182      0.7310         0.983
+         priorzdv_log                        1   0.01776         0.33088      0.0029      0.9572         1.018
+         priorzdv_log*TX_1                   1   0.38521         0.57307      0.4518      0.5015         1.470
+
+                                                     Hazard Ratios                                 
+
+                     Description                           Hazard Ratio  95% Lower CL  95% Upper CL
+                     ------------------------------------  ------------  ------------  ------------
+                     tx 1 vs 0 At priorzdv_log=1.88689909         1.130         0.464         2.752
+
